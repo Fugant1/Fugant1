@@ -33,7 +33,7 @@ In collaboration with the ALGORITMI Centre at the University of Minho, we invest
 
 **Ongoing research · Multimodal post-training and reinforcement learning**
 
-Research code: <https://github.com/Fugant1/AGORA>
+Research code: Not available until the submission.
 
 Investigating acoustically grounded speech emotion recognition in large audio-language models using GRPO, parameter-efficient fine-tuning, and reward functions grounded in measurable speech features. The research explores how data quality, reward design, and acoustic verification influence model reasoning and robustness. Related work includes comparative evaluation of Audio Flamingo 3, Qwen2.5-Omni, and WhisperX + Mistral-7B on MELD and IEMOCAP.
 
