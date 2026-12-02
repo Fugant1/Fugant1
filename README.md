@@ -56,7 +56,7 @@ Co-developed an 11-node LangGraph system for natural-language database querying,
 ## Selected open-source projects
 
 - **AGORA** — Multimodal reinforcement learning, acoustic grounding, and speech emotion recognition.
-  <https://github.com/Fugant1/AGORA>
+  
 - **UMUSP — SemEval 2026** — Multilingual encoder specialization and shared-task evaluation.
   <https://github.com/Fugant1/UMUSP-SemEval2026-Task9>
 - **TextToInsight** — Multi-agent Text-to-SQL, retrieval, iterative validation, and human feedback.
